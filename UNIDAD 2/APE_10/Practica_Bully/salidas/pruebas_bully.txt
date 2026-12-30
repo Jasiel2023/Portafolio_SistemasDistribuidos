@@ -1,0 +1,837 @@
+================================
+   PRUEBAS DEL ALGORITMO BULLY
+================================
+
+================================
+ESCENARIO: 5 PROCESOS
+================================
+Coordinador inicial: P5
+P5 ha sufrido una falla.
+P2 -> P5: PING
+   P5 no responde.
+P2 detecta la falla.
+
+=== INICIO DE ELECCION ===
+
+P2 inicia una eleccion.
+P2 -> P3: ELECTION
+P3 -> P2: OK
+P2 -> P4: ELECTION
+P4 -> P2: OK
+P2 -> P5: ELECTION
+   P5 no responde.
+
+P3 inicia una eleccion.
+P3 -> P4: ELECTION
+P4 -> P3: OK
+P3 -> P5: ELECTION
+   P5 no responde.
+
+P4 inicia una eleccion.
+P4 -> P5: ELECTION
+   P5 no responde.
+
+P4 se declara nuevo coordinador.
+P4 -> P1: COORDINATOR
+P4 -> P2: COORDINATOR
+P4 -> P3: COORDINATOR
+
+=== RESULTADOS DE LA ELECCION ===
+Nuevo coordinador: P4
+Total de mensajes: 12
+Tiempo de convergencia: 0,336 ms
+
+VALIDACION DEL ESCENARIO
+Procesos totales: 5
+Procesos activos: 4
+Coordinador esperado: P4
+Coordinador obtenido: P4
+Resultado: CORRECTO
+
+================================
+ESCENARIO: 10 PROCESOS
+================================
+Coordinador inicial: P10
+P10 ha sufrido una falla.
+P2 -> P10: PING
+   P10 no responde.
+P2 detecta la falla.
+
+=== INICIO DE ELECCION ===
+
+P2 inicia una eleccion.
+P2 -> P3: ELECTION
+P3 -> P2: OK
+P2 -> P4: ELECTION
+P4 -> P2: OK
+P2 -> P5: ELECTION
+P5 -> P2: OK
+P2 -> P6: ELECTION
+P6 -> P2: OK
+P2 -> P7: ELECTION
+P7 -> P2: OK
+P2 -> P8: ELECTION
+P8 -> P2: OK
+P2 -> P9: ELECTION
+P9 -> P2: OK
+P2 -> P10: ELECTION
+   P10 no responde.
+
+P3 inicia una eleccion.
+P3 -> P4: ELECTION
+P4 -> P3: OK
+P3 -> P5: ELECTION
+P5 -> P3: OK
+P3 -> P6: ELECTION
+P6 -> P3: OK
+P3 -> P7: ELECTION
+P7 -> P3: OK
+P3 -> P8: ELECTION
+P8 -> P3: OK
+P3 -> P9: ELECTION
+P9 -> P3: OK
+P3 -> P10: ELECTION
+   P10 no responde.
+
+P4 inicia una eleccion.
+P4 -> P5: ELECTION
+P5 -> P4: OK
+P4 -> P6: ELECTION
+P6 -> P4: OK
+P4 -> P7: ELECTION
+P7 -> P4: OK
+P4 -> P8: ELECTION
+P8 -> P4: OK
+P4 -> P9: ELECTION
+P9 -> P4: OK
+P4 -> P10: ELECTION
+   P10 no responde.
+
+P5 inicia una eleccion.
+P5 -> P6: ELECTION
+P6 -> P5: OK
+P5 -> P7: ELECTION
+P7 -> P5: OK
+P5 -> P8: ELECTION
+P8 -> P5: OK
+P5 -> P9: ELECTION
+P9 -> P5: OK
+P5 -> P10: ELECTION
+   P10 no responde.
+
+P6 inicia una eleccion.
+P6 -> P7: ELECTION
+P7 -> P6: OK
+P6 -> P8: ELECTION
+P8 -> P6: OK
+P6 -> P9: ELECTION
+P9 -> P6: OK
+P6 -> P10: ELECTION
+   P10 no responde.
+
+P7 inicia una eleccion.
+P7 -> P8: ELECTION
+P8 -> P7: OK
+P7 -> P9: ELECTION
+P9 -> P7: OK
+P7 -> P10: ELECTION
+   P10 no responde.
+
+P8 inicia una eleccion.
+P8 -> P9: ELECTION
+P9 -> P8: OK
+P8 -> P10: ELECTION
+   P10 no responde.
+
+P9 inicia una eleccion.
+P9 -> P10: ELECTION
+   P10 no responde.
+
+P9 se declara nuevo coordinador.
+P9 -> P1: COORDINATOR
+P9 -> P2: COORDINATOR
+P9 -> P3: COORDINATOR
+P9 -> P4: COORDINATOR
+P9 -> P5: COORDINATOR
+P9 -> P6: COORDINATOR
+P9 -> P7: COORDINATOR
+P9 -> P8: COORDINATOR
+
+=== RESULTADOS DE LA ELECCION ===
+Nuevo coordinador: P9
+Total de mensajes: 72
+Tiempo de convergencia: 0,821 ms
+
+VALIDACION DEL ESCENARIO
+Procesos totales: 10
+Procesos activos: 9
+Coordinador esperado: P9
+Coordinador obtenido: P9
+Resultado: CORRECTO
+
+================================
+ESCENARIO: 15 PROCESOS
+================================
+Coordinador inicial: P15
+P15 ha sufrido una falla.
+P2 -> P15: PING
+   P15 no responde.
+P2 detecta la falla.
+
+=== INICIO DE ELECCION ===
+
+P2 inicia una eleccion.
+P2 -> P3: ELECTION
+P3 -> P2: OK
+P2 -> P4: ELECTION
+P4 -> P2: OK
+P2 -> P5: ELECTION
+P5 -> P2: OK
+P2 -> P6: ELECTION
+P6 -> P2: OK
+P2 -> P7: ELECTION
+P7 -> P2: OK
+P2 -> P8: ELECTION
+P8 -> P2: OK
+P2 -> P9: ELECTION
+P9 -> P2: OK
+P2 -> P10: ELECTION
+P10 -> P2: OK
+P2 -> P11: ELECTION
+P11 -> P2: OK
+P2 -> P12: ELECTION
+P12 -> P2: OK
+P2 -> P13: ELECTION
+P13 -> P2: OK
+P2 -> P14: ELECTION
+P14 -> P2: OK
+P2 -> P15: ELECTION
+   P15 no responde.
+
+P3 inicia una eleccion.
+P3 -> P4: ELECTION
+P4 -> P3: OK
+P3 -> P5: ELECTION
+P5 -> P3: OK
+P3 -> P6: ELECTION
+P6 -> P3: OK
+P3 -> P7: ELECTION
+P7 -> P3: OK
+P3 -> P8: ELECTION
+P8 -> P3: OK
+P3 -> P9: ELECTION
+P9 -> P3: OK
+P3 -> P10: ELECTION
+P10 -> P3: OK
+P3 -> P11: ELECTION
+P11 -> P3: OK
+P3 -> P12: ELECTION
+P12 -> P3: OK
+P3 -> P13: ELECTION
+P13 -> P3: OK
+P3 -> P14: ELECTION
+P14 -> P3: OK
+P3 -> P15: ELECTION
+   P15 no responde.
+
+P4 inicia una eleccion.
+P4 -> P5: ELECTION
+P5 -> P4: OK
+P4 -> P6: ELECTION
+P6 -> P4: OK
+P4 -> P7: ELECTION
+P7 -> P4: OK
+P4 -> P8: ELECTION
+P8 -> P4: OK
+P4 -> P9: ELECTION
+P9 -> P4: OK
+P4 -> P10: ELECTION
+P10 -> P4: OK
+P4 -> P11: ELECTION
+P11 -> P4: OK
+P4 -> P12: ELECTION
+P12 -> P4: OK
+P4 -> P13: ELECTION
+P13 -> P4: OK
+P4 -> P14: ELECTION
+P14 -> P4: OK
+P4 -> P15: ELECTION
+   P15 no responde.
+
+P5 inicia una eleccion.
+P5 -> P6: ELECTION
+P6 -> P5: OK
+P5 -> P7: ELECTION
+P7 -> P5: OK
+P5 -> P8: ELECTION
+P8 -> P5: OK
+P5 -> P9: ELECTION
+P9 -> P5: OK
+P5 -> P10: ELECTION
+P10 -> P5: OK
+P5 -> P11: ELECTION
+P11 -> P5: OK
+P5 -> P12: ELECTION
+P12 -> P5: OK
+P5 -> P13: ELECTION
+P13 -> P5: OK
+P5 -> P14: ELECTION
+P14 -> P5: OK
+P5 -> P15: ELECTION
+   P15 no responde.
+
+P6 inicia una eleccion.
+P6 -> P7: ELECTION
+P7 -> P6: OK
+P6 -> P8: ELECTION
+P8 -> P6: OK
+P6 -> P9: ELECTION
+P9 -> P6: OK
+P6 -> P10: ELECTION
+P10 -> P6: OK
+P6 -> P11: ELECTION
+P11 -> P6: OK
+P6 -> P12: ELECTION
+P12 -> P6: OK
+P6 -> P13: ELECTION
+P13 -> P6: OK
+P6 -> P14: ELECTION
+P14 -> P6: OK
+P6 -> P15: ELECTION
+   P15 no responde.
+
+P7 inicia una eleccion.
+P7 -> P8: ELECTION
+P8 -> P7: OK
+P7 -> P9: ELECTION
+P9 -> P7: OK
+P7 -> P10: ELECTION
+P10 -> P7: OK
+P7 -> P11: ELECTION
+P11 -> P7: OK
+P7 -> P12: ELECTION
+P12 -> P7: OK
+P7 -> P13: ELECTION
+P13 -> P7: OK
+P7 -> P14: ELECTION
+P14 -> P7: OK
+P7 -> P15: ELECTION
+   P15 no responde.
+
+P8 inicia una eleccion.
+P8 -> P9: ELECTION
+P9 -> P8: OK
+P8 -> P10: ELECTION
+P10 -> P8: OK
+P8 -> P11: ELECTION
+P11 -> P8: OK
+P8 -> P12: ELECTION
+P12 -> P8: OK
+P8 -> P13: ELECTION
+P13 -> P8: OK
+P8 -> P14: ELECTION
+P14 -> P8: OK
+P8 -> P15: ELECTION
+   P15 no responde.
+
+P9 inicia una eleccion.
+P9 -> P10: ELECTION
+P10 -> P9: OK
+P9 -> P11: ELECTION
+P11 -> P9: OK
+P9 -> P12: ELECTION
+P12 -> P9: OK
+P9 -> P13: ELECTION
+P13 -> P9: OK
+P9 -> P14: ELECTION
+P14 -> P9: OK
+P9 -> P15: ELECTION
+   P15 no responde.
+
+P10 inicia una eleccion.
+P10 -> P11: ELECTION
+P11 -> P10: OK
+P10 -> P12: ELECTION
+P12 -> P10: OK
+P10 -> P13: ELECTION
+P13 -> P10: OK
+P10 -> P14: ELECTION
+P14 -> P10: OK
+P10 -> P15: ELECTION
+   P15 no responde.
+
+P11 inicia una eleccion.
+P11 -> P12: ELECTION
+P12 -> P11: OK
+P11 -> P13: ELECTION
+P13 -> P11: OK
+P11 -> P14: ELECTION
+P14 -> P11: OK
+P11 -> P15: ELECTION
+   P15 no responde.
+
+P12 inicia una eleccion.
+P12 -> P13: ELECTION
+P13 -> P12: OK
+P12 -> P14: ELECTION
+P14 -> P12: OK
+P12 -> P15: ELECTION
+   P15 no responde.
+
+P13 inicia una eleccion.
+P13 -> P14: ELECTION
+P14 -> P13: OK
+P13 -> P15: ELECTION
+   P15 no responde.
+
+P14 inicia una eleccion.
+P14 -> P15: ELECTION
+   P15 no responde.
+
+P14 se declara nuevo coordinador.
+P14 -> P1: COORDINATOR
+P14 -> P2: COORDINATOR
+P14 -> P3: COORDINATOR
+P14 -> P4: COORDINATOR
+P14 -> P5: COORDINATOR
+P14 -> P6: COORDINATOR
+P14 -> P7: COORDINATOR
+P14 -> P8: COORDINATOR
+P14 -> P9: COORDINATOR
+P14 -> P10: COORDINATOR
+P14 -> P11: COORDINATOR
+P14 -> P12: COORDINATOR
+P14 -> P13: COORDINATOR
+
+=== RESULTADOS DE LA ELECCION ===
+Nuevo coordinador: P14
+Total de mensajes: 182
+Tiempo de convergencia: 1,358 ms
+
+VALIDACION DEL ESCENARIO
+Procesos totales: 15
+Procesos activos: 14
+Coordinador esperado: P14
+Coordinador obtenido: P14
+Resultado: CORRECTO
+
+================================
+ESCENARIO: 20 PROCESOS
+================================
+Coordinador inicial: P20
+P20 ha sufrido una falla.
+P2 -> P20: PING
+   P20 no responde.
+P2 detecta la falla.
+
+=== INICIO DE ELECCION ===
+
+P2 inicia una eleccion.
+P2 -> P3: ELECTION
+P3 -> P2: OK
+P2 -> P4: ELECTION
+P4 -> P2: OK
+P2 -> P5: ELECTION
+P5 -> P2: OK
+P2 -> P6: ELECTION
+P6 -> P2: OK
+P2 -> P7: ELECTION
+P7 -> P2: OK
+P2 -> P8: ELECTION
+P8 -> P2: OK
+P2 -> P9: ELECTION
+P9 -> P2: OK
+P2 -> P10: ELECTION
+P10 -> P2: OK
+P2 -> P11: ELECTION
+P11 -> P2: OK
+P2 -> P12: ELECTION
+P12 -> P2: OK
+P2 -> P13: ELECTION
+P13 -> P2: OK
+P2 -> P14: ELECTION
+P14 -> P2: OK
+P2 -> P15: ELECTION
+P15 -> P2: OK
+P2 -> P16: ELECTION
+P16 -> P2: OK
+P2 -> P17: ELECTION
+P17 -> P2: OK
+P2 -> P18: ELECTION
+P18 -> P2: OK
+P2 -> P19: ELECTION
+P19 -> P2: OK
+P2 -> P20: ELECTION
+   P20 no responde.
+
+P3 inicia una eleccion.
+P3 -> P4: ELECTION
+P4 -> P3: OK
+P3 -> P5: ELECTION
+P5 -> P3: OK
+P3 -> P6: ELECTION
+P6 -> P3: OK
+P3 -> P7: ELECTION
+P7 -> P3: OK
+P3 -> P8: ELECTION
+P8 -> P3: OK
+P3 -> P9: ELECTION
+P9 -> P3: OK
+P3 -> P10: ELECTION
+P10 -> P3: OK
+P3 -> P11: ELECTION
+P11 -> P3: OK
+P3 -> P12: ELECTION
+P12 -> P3: OK
+P3 -> P13: ELECTION
+P13 -> P3: OK
+P3 -> P14: ELECTION
+P14 -> P3: OK
+P3 -> P15: ELECTION
+P15 -> P3: OK
+P3 -> P16: ELECTION
+P16 -> P3: OK
+P3 -> P17: ELECTION
+P17 -> P3: OK
+P3 -> P18: ELECTION
+P18 -> P3: OK
+P3 -> P19: ELECTION
+P19 -> P3: OK
+P3 -> P20: ELECTION
+   P20 no responde.
+
+P4 inicia una eleccion.
+P4 -> P5: ELECTION
+P5 -> P4: OK
+P4 -> P6: ELECTION
+P6 -> P4: OK
+P4 -> P7: ELECTION
+P7 -> P4: OK
+P4 -> P8: ELECTION
+P8 -> P4: OK
+P4 -> P9: ELECTION
+P9 -> P4: OK
+P4 -> P10: ELECTION
+P10 -> P4: OK
+P4 -> P11: ELECTION
+P11 -> P4: OK
+P4 -> P12: ELECTION
+P12 -> P4: OK
+P4 -> P13: ELECTION
+P13 -> P4: OK
+P4 -> P14: ELECTION
+P14 -> P4: OK
+P4 -> P15: ELECTION
+P15 -> P4: OK
+P4 -> P16: ELECTION
+P16 -> P4: OK
+P4 -> P17: ELECTION
+P17 -> P4: OK
+P4 -> P18: ELECTION
+P18 -> P4: OK
+P4 -> P19: ELECTION
+P19 -> P4: OK
+P4 -> P20: ELECTION
+   P20 no responde.
+
+P5 inicia una eleccion.
+P5 -> P6: ELECTION
+P6 -> P5: OK
+P5 -> P7: ELECTION
+P7 -> P5: OK
+P5 -> P8: ELECTION
+P8 -> P5: OK
+P5 -> P9: ELECTION
+P9 -> P5: OK
+P5 -> P10: ELECTION
+P10 -> P5: OK
+P5 -> P11: ELECTION
+P11 -> P5: OK
+P5 -> P12: ELECTION
+P12 -> P5: OK
+P5 -> P13: ELECTION
+P13 -> P5: OK
+P5 -> P14: ELECTION
+P14 -> P5: OK
+P5 -> P15: ELECTION
+P15 -> P5: OK
+P5 -> P16: ELECTION
+P16 -> P5: OK
+P5 -> P17: ELECTION
+P17 -> P5: OK
+P5 -> P18: ELECTION
+P18 -> P5: OK
+P5 -> P19: ELECTION
+P19 -> P5: OK
+P5 -> P20: ELECTION
+   P20 no responde.
+
+P6 inicia una eleccion.
+P6 -> P7: ELECTION
+P7 -> P6: OK
+P6 -> P8: ELECTION
+P8 -> P6: OK
+P6 -> P9: ELECTION
+P9 -> P6: OK
+P6 -> P10: ELECTION
+P10 -> P6: OK
+P6 -> P11: ELECTION
+P11 -> P6: OK
+P6 -> P12: ELECTION
+P12 -> P6: OK
+P6 -> P13: ELECTION
+P13 -> P6: OK
+P6 -> P14: ELECTION
+P14 -> P6: OK
+P6 -> P15: ELECTION
+P15 -> P6: OK
+P6 -> P16: ELECTION
+P16 -> P6: OK
+P6 -> P17: ELECTION
+P17 -> P6: OK
+P6 -> P18: ELECTION
+P18 -> P6: OK
+P6 -> P19: ELECTION
+P19 -> P6: OK
+P6 -> P20: ELECTION
+   P20 no responde.
+
+P7 inicia una eleccion.
+P7 -> P8: ELECTION
+P8 -> P7: OK
+P7 -> P9: ELECTION
+P9 -> P7: OK
+P7 -> P10: ELECTION
+P10 -> P7: OK
+P7 -> P11: ELECTION
+P11 -> P7: OK
+P7 -> P12: ELECTION
+P12 -> P7: OK
+P7 -> P13: ELECTION
+P13 -> P7: OK
+P7 -> P14: ELECTION
+P14 -> P7: OK
+P7 -> P15: ELECTION
+P15 -> P7: OK
+P7 -> P16: ELECTION
+P16 -> P7: OK
+P7 -> P17: ELECTION
+P17 -> P7: OK
+P7 -> P18: ELECTION
+P18 -> P7: OK
+P7 -> P19: ELECTION
+P19 -> P7: OK
+P7 -> P20: ELECTION
+   P20 no responde.
+
+P8 inicia una eleccion.
+P8 -> P9: ELECTION
+P9 -> P8: OK
+P8 -> P10: ELECTION
+P10 -> P8: OK
+P8 -> P11: ELECTION
+P11 -> P8: OK
+P8 -> P12: ELECTION
+P12 -> P8: OK
+P8 -> P13: ELECTION
+P13 -> P8: OK
+P8 -> P14: ELECTION
+P14 -> P8: OK
+P8 -> P15: ELECTION
+P15 -> P8: OK
+P8 -> P16: ELECTION
+P16 -> P8: OK
+P8 -> P17: ELECTION
+P17 -> P8: OK
+P8 -> P18: ELECTION
+P18 -> P8: OK
+P8 -> P19: ELECTION
+P19 -> P8: OK
+P8 -> P20: ELECTION
+   P20 no responde.
+
+P9 inicia una eleccion.
+P9 -> P10: ELECTION
+P10 -> P9: OK
+P9 -> P11: ELECTION
+P11 -> P9: OK
+P9 -> P12: ELECTION
+P12 -> P9: OK
+P9 -> P13: ELECTION
+P13 -> P9: OK
+P9 -> P14: ELECTION
+P14 -> P9: OK
+P9 -> P15: ELECTION
+P15 -> P9: OK
+P9 -> P16: ELECTION
+P16 -> P9: OK
+P9 -> P17: ELECTION
+P17 -> P9: OK
+P9 -> P18: ELECTION
+P18 -> P9: OK
+P9 -> P19: ELECTION
+P19 -> P9: OK
+P9 -> P20: ELECTION
+   P20 no responde.
+
+P10 inicia una eleccion.
+P10 -> P11: ELECTION
+P11 -> P10: OK
+P10 -> P12: ELECTION
+P12 -> P10: OK
+P10 -> P13: ELECTION
+P13 -> P10: OK
+P10 -> P14: ELECTION
+P14 -> P10: OK
+P10 -> P15: ELECTION
+P15 -> P10: OK
+P10 -> P16: ELECTION
+P16 -> P10: OK
+P10 -> P17: ELECTION
+P17 -> P10: OK
+P10 -> P18: ELECTION
+P18 -> P10: OK
+P10 -> P19: ELECTION
+P19 -> P10: OK
+P10 -> P20: ELECTION
+   P20 no responde.
+
+P11 inicia una eleccion.
+P11 -> P12: ELECTION
+P12 -> P11: OK
+P11 -> P13: ELECTION
+P13 -> P11: OK
+P11 -> P14: ELECTION
+P14 -> P11: OK
+P11 -> P15: ELECTION
+P15 -> P11: OK
+P11 -> P16: ELECTION
+P16 -> P11: OK
+P11 -> P17: ELECTION
+P17 -> P11: OK
+P11 -> P18: ELECTION
+P18 -> P11: OK
+P11 -> P19: ELECTION
+P19 -> P11: OK
+P11 -> P20: ELECTION
+   P20 no responde.
+
+P12 inicia una eleccion.
+P12 -> P13: ELECTION
+P13 -> P12: OK
+P12 -> P14: ELECTION
+P14 -> P12: OK
+P12 -> P15: ELECTION
+P15 -> P12: OK
+P12 -> P16: ELECTION
+P16 -> P12: OK
+P12 -> P17: ELECTION
+P17 -> P12: OK
+P12 -> P18: ELECTION
+P18 -> P12: OK
+P12 -> P19: ELECTION
+P19 -> P12: OK
+P12 -> P20: ELECTION
+   P20 no responde.
+
+P13 inicia una eleccion.
+P13 -> P14: ELECTION
+P14 -> P13: OK
+P13 -> P15: ELECTION
+P15 -> P13: OK
+P13 -> P16: ELECTION
+P16 -> P13: OK
+P13 -> P17: ELECTION
+P17 -> P13: OK
+P13 -> P18: ELECTION
+P18 -> P13: OK
+P13 -> P19: ELECTION
+P19 -> P13: OK
+P13 -> P20: ELECTION
+   P20 no responde.
+
+P14 inicia una eleccion.
+P14 -> P15: ELECTION
+P15 -> P14: OK
+P14 -> P16: ELECTION
+P16 -> P14: OK
+P14 -> P17: ELECTION
+P17 -> P14: OK
+P14 -> P18: ELECTION
+P18 -> P14: OK
+P14 -> P19: ELECTION
+P19 -> P14: OK
+P14 -> P20: ELECTION
+   P20 no responde.
+
+P15 inicia una eleccion.
+P15 -> P16: ELECTION
+P16 -> P15: OK
+P15 -> P17: ELECTION
+P17 -> P15: OK
+P15 -> P18: ELECTION
+P18 -> P15: OK
+P15 -> P19: ELECTION
+P19 -> P15: OK
+P15 -> P20: ELECTION
+   P20 no responde.
+
+P16 inicia una eleccion.
+P16 -> P17: ELECTION
+P17 -> P16: OK
+P16 -> P18: ELECTION
+P18 -> P16: OK
+P16 -> P19: ELECTION
+P19 -> P16: OK
+P16 -> P20: ELECTION
+   P20 no responde.
+
+P17 inicia una eleccion.
+P17 -> P18: ELECTION
+P18 -> P17: OK
+P17 -> P19: ELECTION
+P19 -> P17: OK
+P17 -> P20: ELECTION
+   P20 no responde.
+
+P18 inicia una eleccion.
+P18 -> P19: ELECTION
+P19 -> P18: OK
+P18 -> P20: ELECTION
+   P20 no responde.
+
+P19 inicia una eleccion.
+P19 -> P20: ELECTION
+   P20 no responde.
+
+P19 se declara nuevo coordinador.
+P19 -> P1: COORDINATOR
+P19 -> P2: COORDINATOR
+P19 -> P3: COORDINATOR
+P19 -> P4: COORDINATOR
+P19 -> P5: COORDINATOR
+P19 -> P6: COORDINATOR
+P19 -> P7: COORDINATOR
+P19 -> P8: COORDINATOR
+P19 -> P9: COORDINATOR
+P19 -> P10: COORDINATOR
+P19 -> P11: COORDINATOR
+P19 -> P12: COORDINATOR
+P19 -> P13: COORDINATOR
+P19 -> P14: COORDINATOR
+P19 -> P15: COORDINATOR
+P19 -> P16: COORDINATOR
+P19 -> P17: COORDINATOR
+P19 -> P18: COORDINATOR
+
+=== RESULTADOS DE LA ELECCION ===
+Nuevo coordinador: P19
+Total de mensajes: 342
+Tiempo de convergencia: 1,425 ms
+
+VALIDACION DEL ESCENARIO
+Procesos totales: 20
+Procesos activos: 19
+Coordinador esperado: P19
+Coordinador obtenido: P19
+Resultado: CORRECTO
