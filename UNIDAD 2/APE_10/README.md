@@ -19,15 +19,8 @@ No se requiere Docker, Maven, bases de datos ni bibliotecas externas.
 - `Practica_Bully/Main.java`: escenario básico con cinco procesos.
 - `Practica_Bully/Proceso.java`: representación de los procesos, estados y mensajes.
 - `Practica_Bully/Bully.java`: lógica de elección del coordinador.
-- `Practica_Bully/PruebasBully.java`: pruebas con 5, 10, 15 y 20 procesos.
+- `Practica_Bully/PruebasBully.java`: pruebas con 5, 9 y 17 procesos.
 - `Practica_Bully/salidas/pruebas_bully.txt`: resultados experimentales.
-
-## Descargar el repositorio
-
-```bash
-git clone https://github.com/Sebaslsst/Sistemas_Distribuidos_Portafolio.git
-cd Sistemas_Distribuidos_Portafolio/APE_10
-```
 
 ## Compilar
 
@@ -96,8 +89,6 @@ Los procesos y los mensajes se simulan mediante objetos Java dentro
 de una misma JVM. Los tiempos de convergencia representan el tiempo
 de ejecución de esta simulación, no latencias de una red física.
 
-## Autor
+## Evidencia
 
-Leonardo Sebastian Sánchez Torres  
-Carrera de Computación  
-Universidad Nacional de Loja
+La evidencia se encuentra en `Quezada_Jasiel_APE10.pdf`.
